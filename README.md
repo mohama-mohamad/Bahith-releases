@@ -22,17 +22,29 @@ enough. Bahith folds those differences, so `مدرسه` finds `مَدْرَسَ�
 
 ## Screenshots
 
-*The screenshots use sample files.*
+*The screenshots use sample files. The interface follows the language of Windows: English or Arabic.*
+
+### English
 
 | Search | Inside files |
 |:---:|:---:|
 | ![Search](images/search.png) | ![Inside files](images/content.png) |
 
-| Settings | Arabic interface |
+| PDF preview | Recent searches |
 |:---:|:---:|
-| ![Settings](images/settings.png) | ![Arabic interface](images/arabic.png) |
+| ![PDF preview](images/pdf.png) | ![Recent searches](images/home.png) |
 
-<p align="center"><img src="images/about.png" width="49%" alt="About"></p>
+<p align="center"><img src="images/settings.png" width="49%" alt="Settings"></p>
+
+### العربية
+
+| البحث | معاينة PDF |
+|:---:|:---:|
+| ![البحث](images/ar-search.png) | ![معاينة PDF](images/ar-pdf.png) |
+
+| عمليات البحث السابقة | الإعدادات |
+|:---:|:---:|
+| ![عمليات البحث السابقة](images/ar-home.png) | ![الإعدادات](images/ar-settings.png) |
 
 ## Features
 
