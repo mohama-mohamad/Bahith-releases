@@ -42,6 +42,8 @@ enough. Bahith folds those differences, so `مدرسه` finds `مَدْرَسَ�
 - **Filters** — `ext:pdf`, `size:>10mb`, `date:week`, `path:Downloads`, `-word`, `"exact phrase"`, `*.mp4`.
 - **Instant indexing service** (optional) — picks up changes made while Bahith was closed, from the NTFS journal.
 - **Sort** by best match, newest or largest (`Ctrl+S`); open a result with `Ctrl+1`…`Ctrl+9`.
+- **PDF preview** — shows the page holding your words, highlighted.
+- **Search history** — recent searches on the home screen; `Alt+↑` / `Alt+↓` steps through them.
 - **Preview**, calculator, pinned items (`Ctrl+D`) and quick commands (lock, sleep, restart, shut down).
 - **Clipboard history** — off until you turn it on; stored encrypted on your computer.
 - **Signed automatic updates**, installed silently.
@@ -79,6 +81,7 @@ Windows 10 or 11, 64-bit.
 - بحث داخل ملفات PDF وOffice والنصوص.
 - خدمة فهرسة فورية اختيارية تلتقط التغييرات التي تمت والبرنامج مغلق (تحتاج موافقة المدير).
 - ترتيب النتائج حسب الأنسب أو الأحدث أو الأكبر، وفتحها بالأرقام.
+- معاينة صفحة PDF مع تظليل الكلمة، وسجل لعمليات البحث.
 - معاينة، وحاسبة، ومفضلة، وأوامر سريعة، وسجل للحافظة (معطّل افتراضياً ومشفّر).
 - بلا حساب ولا إعلانات ولا جمع بيانات، والفهرس يبقى على جهازك.
 - تحديثات موقّعة تُثبَّت تلقائياً وبصمت.
