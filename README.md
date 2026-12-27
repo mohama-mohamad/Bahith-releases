@@ -40,6 +40,8 @@ enough. Bahith folds those differences, so `مدرسه` finds `مَدْرَسَ�
 - **Arabic-aware** — ignores diacritics and letter variants, and fixes text typed with the wrong keyboard layout.
 - **Inside files** — PDF, Office and text files, including Windows-1256 encoded ones.
 - **Filters** — `ext:pdf`, `size:>10mb`, `date:week`, `path:Downloads`, `-word`, `"exact phrase"`, `*.mp4`.
+- **Instant indexing service** (optional) — picks up changes made while Bahith was closed, from the NTFS journal.
+- **Sort** by best match, newest or largest (`Ctrl+S`); open a result with `Ctrl+1`…`Ctrl+9`.
 - **Preview**, calculator, pinned items (`Ctrl+D`) and quick commands (lock, sleep, restart, shut down).
 - **Clipboard history** — off until you turn it on; stored encrypted on your computer.
 - **Signed automatic updates**, installed silently.
@@ -50,7 +52,9 @@ enough. Bahith folds those differences, so `مدرسه` finds `مَدْرَسَ�
 ## Download and install
 
 Download **[Bahith-Setup.exe](https://github.com/mohama-mohamad/Bahith-releases/releases/latest/download/Bahith-Setup.exe)** and run it.
-It installs for the current user only, so no administrator rights are needed.
+It installs for the current user only, so no administrator rights are needed. Only the optional instant
+indexing service (Settings) asks for them: it runs as a Windows service, turns on the NTFS change journal
+on drives that have none, and tells the app only about folders you are allowed to open.
 
 ## Requirements
 
@@ -73,6 +77,8 @@ Windows 10 or 11, 64-bit.
 - بحث فوري في الملفات والمجلدات والتطبيقات وإعدادات ويندوز.
 - يتجاهل التشكيل والهمزات والتاء المربوطة، ويصحّح الكتابة بلغة لوحة المفاتيح الخطأ.
 - بحث داخل ملفات PDF وOffice والنصوص.
+- خدمة فهرسة فورية اختيارية تلتقط التغييرات التي تمت والبرنامج مغلق (تحتاج موافقة المدير).
+- ترتيب النتائج حسب الأنسب أو الأحدث أو الأكبر، وفتحها بالأرقام.
 - معاينة، وحاسبة، ومفضلة، وأوامر سريعة، وسجل للحافظة (معطّل افتراضياً ومشفّر).
 - بلا حساب ولا إعلانات ولا جمع بيانات، والفهرس يبقى على جهازك.
 - تحديثات موقّعة تُثبَّت تلقائياً وبصمت.
